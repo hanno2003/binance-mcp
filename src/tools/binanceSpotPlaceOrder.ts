@@ -1,7 +1,7 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
 import { algoClient, spotClient } from "../config/client.js";
-import { OrderType, Side } from "@binance/connector-typescript";
+import { OrderType, Side } from "@binance/connector";
 
 export function registerBinanceSpotPlaceOrder(server: McpServer) {
   server.tool(
